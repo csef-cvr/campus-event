@@ -1,1 +1,1 @@
-Updated README.md directly on GitHub
+Updated README directly on GitHub for Git Fetch and Pull demonstration.
