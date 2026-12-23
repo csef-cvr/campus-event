@@ -1,37 +1,208 @@
+:root {
+    --brand: #4f46e5;
+    --brand-dark: #4338ca;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --soft: #f8fafc;
+    --border: #e2e8f0;
+    --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f4f8;
-    text-align: center;
-    padding: 60px 20px;
     margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: #ffffff;
+    line-height: 1.6;
 }
 
-h1 {
-    color: #1a73e8;
-    font-size: 32px;
+.wrap {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
 }
 
-p {
-    font-size: 18px;
-    color: #333;
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
 }
 
-button {
-    background-color: #1a73e8;
-    color: white;
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.brand span {
+    color: var(--brand);
+}
+
+.links {
+    display: flex;
+    gap: 28px;
+}
+
+.links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.links a:hover {
+    color: var(--ink);
+}
+
+.hero {
+    text-align: center;
+    padding: 96px 0 88px;
+    background:
+        radial-gradient(1000px 400px at 50% -10%, #eef2ff 0%, rgba(238, 242, 255, 0) 70%),
+        var(--soft);
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin: 22px 0 18px;
+}
+
+.lead {
+    max-width: 620px;
+    margin: 0 auto 32px;
+    font-size: 19px;
+    color: var(--muted);
+}
+
+.btn {
+    display: inline-block;
     border: none;
-    padding: 12px 24px;
-    font-size: 16px;
-    border-radius: 6px;
     cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 30px;
+    border-radius: 10px;
+    transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
 }
 
-button:hover {
-    background-color: #1558b0;
+.btn-primary {
+    background: var(--brand);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.28);
 }
 
-#message {
-    font-weight: bold;
-    color: #1a7f37;
-    margin-top: 20px;
+.btn-primary:hover {
+    background: var(--brand-dark);
+    transform: translateY(-1px);
+}
+
+.message {
+    margin-top: 22px;
+    font-weight: 600;
+    color: var(--brand-dark);
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.message.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.features {
+    padding: 72px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: -0.02em;
+    margin: 0 0 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.site-footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+@media (max-width: 720px) {
+    .hero {
+        padding: 64px 0 56px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
 }

@@ -3,16 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Event Management System</title>
+    <title>CampusHub — Campus Event Management</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Campus Event Management System</h1>
-        <p>A simple website to create, find, and manage events on campus.</p>
-        <button id="myButton">Click Me</button>
-        <p id="message"></p>
-    </div>
+    <header class="site-header">
+        <div class="wrap nav">
+            <a class="brand" href="#">Campus<span>Hub</span></a>
+            <nav class="links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <span class="badge">Campus Event Management System</span>
+                <h1>Run every campus event,<br>in one place.</h1>
+                <p class="lead">
+                    CampusHub helps students and staff create, discover, and manage
+                    events on campus — from club meetups to graduation.
+                </p>
+                <button class="btn btn-primary" id="myButton">Get Started</button>
+                <p class="message" id="message"></p>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="wrap">
+                <h2 class="section-title">Everything your campus needs</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Create events</h3>
+                        <p>Publish events in minutes with dates, venues, and details.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Discover events</h3>
+                        <p>Browse and search what's happening across every department.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Manage RSVPs</h3>
+                        <p>Track attendees and keep organisers and students in sync.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="wrap">© 2026 CampusHub — Built for campuses, powered by students.</div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
