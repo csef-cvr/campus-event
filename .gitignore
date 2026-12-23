@@ -33,9 +33,17 @@ coverage/
 .env.*.local
 
 # Editor / IDE
+.vscode/
 .idea/
 *.swp
 *.swo
+
+# Screenshots
+screenshots/
+Screenshots/
+Screenshot*.png
+screenshot*.png
+Screen Shot*.png
 
 # OS files
 .DS_Store
